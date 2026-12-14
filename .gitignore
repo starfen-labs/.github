@@ -1,0 +1,6 @@
+# Local Python environment for assets/brand/tools
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store
