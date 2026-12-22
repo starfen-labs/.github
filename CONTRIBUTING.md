@@ -14,7 +14,7 @@ Thanks for helping with Starfen. It's early, so for anything large, open an issu
 - Title it the [Conventional Commits](https://www.conventionalcommits.org) way, such as `fix(server): resume the stream after a reconnect`. A check on each pull request tells you if it doesn't.
 - In the description, say what changed and why, how you checked it, and what you didn't check.
 - Pull requests are squash-merged, so the title and the description become the commit on `main`. Write them for whoever reads the history.
-- If an AI agent helped, end the description with its `Co-Authored-By:` line.
+- If an AI agent helped, end your commits with its `Co-Authored-By:` line, and leave it out of the description. GitHub carries it into the squash commit.
 - A maintainer reviews and merges.
 
 ## Issues
