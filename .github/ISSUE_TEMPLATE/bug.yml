@@ -1,0 +1,52 @@
+name: Bug
+description: Something doesn't work as it should.
+title: "fix: "
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: Search open and closed issues first. Never report a vulnerability here, see [SECURITY.md](https://github.com/starfen-labs/.github/blob/main/SECURITY.md).
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Exactly what you did.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: A release, or `main` at a commit.
+      placeholder: main at 1a2b3c4
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: macOS 26.2
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Errors as text. Leave out keys, tokens, and anything private.
+      render: text

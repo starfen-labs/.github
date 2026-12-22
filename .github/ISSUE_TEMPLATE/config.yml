@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/starfen-labs/.github/blob/main/SECURITY.md
+    about: Privately. Never in an issue.

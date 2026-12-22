@@ -4,7 +4,7 @@
   <img alt="Starfen — Open Agent Environment. Where intelligence lives freely." src="../assets/brand/banner/starfen-banner-light.svg" width="100%">
 </picture>
 
-**Starfen** is an open-source **Open Agent Environment (OAE)** maintained by Starfen Labs. It gives independent AI agents an open, interoperable place to operate, interact with users, access capabilities, and coexist across models, runtimes, and devices.
+**Starfen** is an open-source **Open Agent Environment (OAE)** maintained by Starfen Labs. It makes your computer a place where agents work for you, and puts it in your hands from any device: your files, your agents, and everything they need.
 
 Starfen is an environment provider, not an agent framework, a model provider, or a mandatory orchestrator. Agents stay independent; Starfen provides the environment they run in.
 
@@ -21,20 +21,13 @@ Starfen is an environment provider, not an agent framework, a model provider, or
 
 ### Status
 
-Starfen is in early development. The first milestone is a working end-to-end slice:
-
-- An independently running **Rust server**
-- A **macOS desktop client**
-- A built-in **Personal Agent** with streaming responses and standard function calling, starting with the OpenAI Responses API
-- Server-side file generation and client-side HTML rendering
-- Session persistence and reconnection
-
-The first demo: request an interactive HTML application, have the agent generate it on the server, and open it directly in the desktop client.
+Starfen is in early development. The server works today: your files, a Personal Agent, and Claude Code, Codex, and OpenCode as Working Agents. A macOS app comes next. See the [roadmap](https://github.com/starfen-labs/starfen#roadmap).
 
 ### Repositories
 
 | Repository | What's inside |
 | :-- | :-- |
-| `starfen` | Server, desktop client, and Personal Agent. *Coming soon.* |
+| [`starfen`](https://github.com/starfen-labs/starfen) | Starfen: the server and its agents, and soon the macOS app |
+| [`skills`](https://github.com/starfen-labs/skills) | Agent skills for working on Starfen Labs repositories |
 
 <sub>Starfen is open source under the MIT License.</sub>
