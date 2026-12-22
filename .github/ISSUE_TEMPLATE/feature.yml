@@ -1,0 +1,17 @@
+name: Feature
+description: Something Starfen should do. One idea per issue.
+title: "feat: "
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What you want to do, and what stands in the way. The problem first, before any solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would help, if you know.
